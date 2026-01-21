@@ -1,2 +1,4 @@
 hello iam suvarna
-iam from hyderabad
+iam from Hyderabad
+iam learning data science
+iam currently in DL module
